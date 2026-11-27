@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b4db8">
+<title>Studio Digital | Sua ideia, nossa criatividade</title>
+<style>
+:root{--blue:#0b4db8;--navy:#092b62;--sky:#eaf3ff;--ink:#14233b;--muted:#64748b;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:#f8fbff;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid #e5edf8}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}.brand{display:flex;align-items:center;gap:10px;font-weight:850;color:var(--navy);font-size:1.1rem}.mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#0b4db8,#67a8ff);color:white;display:grid;place-items:center;font-weight:900;box-shadow:0 7px 18px #0b4db833}
+nav{display:flex;gap:22px;color:#40516b;font-size:.94rem}nav a:hover{color:var(--blue)}.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:12px;padding:12px 18px;background:var(--blue);color:white;font-weight:750;cursor:pointer;box-shadow:0 8px 20px #0b4db82b}.btn:hover{background:#083d96}.btn.light{background:white;color:var(--blue);border:1px solid #d6e5fb;box-shadow:none}
+.hero{padding:76px 0 64px;background:radial-gradient(circle at 85% 20%,#c9e1ff 0,transparent 28%),linear-gradient(135deg,#f4f9ff,#e8f2ff)}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:44px}.eyebrow{display:inline-block;padding:7px 12px;border-radius:99px;background:#dcecff;color:#0b4db8;font-size:.82rem;font-weight:800}.hero h1{font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.04;letter-spacing:-.045em;margin:18px 0;color:var(--navy)}.hero p{font-size:1.12rem;color:#52647d;max-width:570px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.visual{min-height:330px;border-radius:28px;background:linear-gradient(145deg,#0b4db8,#092b62);padding:24px;display:grid;place-items:center;box-shadow:0 25px 60px #0b4db82b;position:relative;overflow:hidden}.visual:before,.visual:after{content:"";position:absolute;border:1px solid #ffffff30;border-radius:50%;width:290px;height:290px}.visual:after{width:390px;height:390px}.mock{z-index:1;background:white;border-radius:18px;padding:22px;width:min(270px,90%);box-shadow:0 15px 35px #001c4d55;transform:rotate(-4deg)}.mock small{color:var(--blue);font-weight:800;letter-spacing:.12em}.mock h3{font-size:1.7rem;line-height:1.1;color:var(--navy);margin:12px 0}.mock p{font-size:.85rem;color:#61718a}.mock .line{height:8px;background:#e8f1ff;border-radius:9px;margin-top:10px}
+section{padding:66px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 32px}.section-head h2{font-size:2rem;color:var(--navy);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e4edf8;border-radius:18px;padding:22px;box-shadow:0 8px 24px #12345a08}.icon{width:48px;height:48px;border-radius:14px;background:var(--sky);display:grid;place-items:center;font-size:1.4rem}.card h3{margin:14px 0 5px;color:var(--navy)}.card p{color:var(--muted);font-size:.94rem;margin:0 0 14px}.price{font-size:1.35rem;font-weight:850;color:var(--blue)}.sub{font-size:.78rem;color:var(--muted);font-weight:500}.card .btn{width:100%;margin-top:15px}
+.print{background:#eef5ff}.notice{margin-top:20px;padding:14px 16px;border-radius:12px;background:#fff8e7;border:1px solid #f4dfaa;color:#75531a;font-size:.9rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:20px;border-radius:16px;background:white;border:1px solid #e4edf8}.num{font-size:.8rem;color:var(--blue);font-weight:900}.step h3{font-size:1rem;margin:8px 0 5px}.step p{font-size:.88rem;color:var(--muted);margin:0}
+.contact{background:linear-gradient(135deg,#092b62,#0b4db8);color:white;text-align:center;border-radius:26px;padding:42px 24px}.contact h2{font-size:2rem;margin:0 0 8px}.contact p{color:#d7e7ff;margin:0 auto 20px;max-width:600px}
+footer{padding:26px 0;color:#718096;font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;border-top:1px solid #e5edf8;padding-top:20px}
+@media(max-width:800px){nav{display:none}.hero-grid{grid-template-columns:1fr}.visual{min-height:270px}.cards{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.hero{padding:52px 0}.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.nav>.btn{padding:10px 12px;font-size:.85rem}.section-head h2{font-size:1.7rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><span class="mark">SD</span><span>STUDIO DIGITAL</span></a>
+  <nav><a href="#inicio">Início</a><a href="#digitais">Convites digitais</a><a href="#print">Studio Print</a><a href="#como-funciona">Como funciona</a></nav>
+  <a class="btn" href="#contato">Fazer pedido</a>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap hero-grid">
+  <div><span class="eyebrow">CRIATIVIDADE EM CADA DETALHE</span>
+    <h1>Sua ideia,<br>nossa criatividade.</h1>
+    <p>Convites e papelaria personalizados para transformar momentos especiais em lembranças únicas.</p>
+    <div class="hero-actions"><a class="btn" href="#digitais">Conhecer catálogo</a><a class="btn light" href="#contato">Solicitar orçamento</a></div>
+  </div>
+  <div class="visual"><div class="mock"><small>STUDIO DIGITAL</small><h3>Um convite especial para um momento inesquecível.</h3><p>Design feito com carinho para a sua celebração.</p><div class="line"></div><div class="line" style="width:72%"></div></div></div>
+</div></section>
+<section id="digitais"><div class="wrap">
+  <div class="section-head"><h2>Convites e produtos digitais</h2><p>Escolha um modelo e personalize com as informações do seu evento.</p></div>
+  <div class="cards">
+    <article class="card"><div class="icon">✉️</div><h3>Convite simples</h3><p>Um convite digital bonito e objetivo.</p><div class="price">R$ 15,00</div><a class="btn" href="#contato" onclick="choose('Convite simples — R$ 15,00')">Quero esse</a></article>
+    <article class="card"><div class="icon">🎨</div><h3>Convite personalizado</h3><p>Arte criada conforme o tema e as preferências do evento.</p><div class="price">R$ 25,00</div><a class="btn" href="#contato" onclick="choose('Convite personalizado — R$ 25,00')">Quero esse</a></article>
+    <article class="card"><div class="icon">🎞️</div><h3>Convite animado</h3><p>Uma apresentação com movimento e estilo.</p><div class="price">R$ 35,00</div><a class="btn" href="#contato" onclick="choose('Convite animado — R$ 35,00')">Quero esse</a></article>
+    <article class="card"><div class="icon">📲</div><h3>Convite interativo</h3><p>Com botões e informações úteis para os convidados.</p><div class="price">R$ 45,00</div><a class="btn" href="#contato" onclick="choose('Convite interativo — R$ 45,00')">Quero esse</a></article>
+    <article class="card"><div class="icon">🗓️</div><h3>Planner digital</h3><p>Organize compromissos, tarefas e planos.</p><div class="price">R$ 15,00</div><a class="btn" href="#contato" onclick="choose('Planner digital — R$ 15,00')">Quero esse</a></article>
+    <article class="card"><div class="icon">💌</div><h3>Cartão digital</h3><p>Uma mensagem especial em um design personalizado.</p><div class="price">R$ 10,00</div><a class="btn" href="#contato" onclick="choose('Cartão digital — R$ 10,00')">Quero esse</a></article>
+  </div>
+</div></section>
+<section class="print" id="print"><div class="wrap">
+  <div class="section-head"><h2>Studio Print</h2><p>Se preferir, sua arte também pode virar um produto impresso.</p></div>
+  <div class="cards">
+    <article class="card"><div class="icon">🖨️</div><h3>Convites impressos</h3><p>Opções para pequenas e grandes quantidades.</p><div class="price">Sob orçamento</div><a class="btn" href="#contato" onclick="choose('Convites impressos — solicitar orçamento')">Solicitar orçamento</a></article>
+    <article class="card"><div class="icon">🏷️</div><h3>Tags e adesivos</h3><p>Detalhes personalizados para lembrancinhas e embalagens.</p><div class="price">Sob orçamento</div><a class="btn" href="#contato" onclick="choose('Tags e adesivos — solicitar orçamento')">Solicitar orçamento</a></article>
+    <article class="card"><div class="icon">🪪</div><h3>Cartões impressos</h3><p>Cartões para divulgar sua marca ou celebrar ocasiões.</p><div class="price">Sob orçamento</div><a class="btn" href="#contato" onclick="choose('Cartões impressos — solicitar orçamento')">Solicitar orçamento</a></article>
+  </div>
+  <div class="notice"><strong>Importante:</strong> produtos impressos dependem de cotação da gráfica, quantidade, acabamento e entrega. O valor final será confirmado antes de qualquer produção.</div>
+</div></section>
+<section id="como-funciona"><div class="wrap">
+  <div class="section-head"><h2>Como funciona</h2><p>Um processo simples, com aprovação antes da entrega.</p></div>
+  <div class="steps">
+    <div class="step"><span class="num">PASSO 01</span><h3>Escolha o produto</h3><p>Conte qual modelo ou serviço você deseja.</p></div>
+    <div class="step"><span class="num">PASSO 02</span><h3>Envie as informações</h3><p>Informe tema, textos, cores e detalhes necessários.</p></div>
+    <div class="step"><span class="num">PASSO 03</span><h3> aprove a arte</h3><p>Você confere a prévia e solicita ajustes combinados.</p></div>
+    <div class="step"><span class="num">PASSO 04</span><h3>Receba seu pedido</h3><p>Após a aprovação e combinação do pagamento, entregamos o arquivo ou confirmamos a impressão.</p></div>
+  </div>
+</div></section>
+<section id="contato"><div class="wrap"><div class="contact">
+  <h2>Vamos criar algo especial?</h2><p>Conte sua ideia e solicite um orçamento. Será um prazer ajudar a transformar seu projeto em realidade.</p>
+  <a class="btn light" id="whats" href="mailto:SEUEMAIL@EXEMPLO.COM?subject=Pedido%20-%20Studio%20Digital">Solicitar pelo e-mail</a>
+  <p style="font-size:.78rem;margin:14px auto 0">Contato provisório: personalize o botão com seu WhatsApp ou e-mail antes de publicar.</p>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><span><strong>Studio Digital</strong> · Sua ideia, nossa criatividade.</span><span>© <span id="year"></span> Studio Digital. Todos os direitos reservados.</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+function choose(product){
+  const subject=encodeURIComponent('Pedido - '+product);
+  const link=document.getElementById('whats');
+  link.href='mailto:SEUEMAIL@EXEMPLO.COM?subject='+subject;
+}
+</script>
+</body></html>
